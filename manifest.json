@@ -111,21 +111,21 @@
     },
     {
       "projectId": "ha1mEyJS",
-      "versionId": "xzViDgSE",
-      "version": "1.2.9",
+      "versionId": "edC6tpuF",
+      "version": "1.2.10",
       "slug": "player-animation-library"
     }
   ],
   "client": {
-    "version": "1.1.14",
-    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.14/kaosmc-client-1.1.14.jar",
-    "sha256": "0209ca19b698b74445bed0b4c3d3c7488a9a3b8521d717c4016c6bad3472783b"
+    "version": "1.1.15",
+    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.15/kaosmc-client-1.1.15.jar",
+    "sha256": "76ae7f5fca125416dc23a72fd0dfabdba5c4b79a2def641233d439b64eb7423a"
   },
   "launcher": {
-    "version": "1.1.14",
-    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.14/KaosMC-Launcher-Setup-1.1.14.exe",
-    "sha256": "fad30d4ffdb87b3b763866a0ca408de255c8642009b18669be92bc819a8bcf54",
-    "notes": "Nueva portada de Navidad en el launcher y pantalla de carga navideña en el juego.\n¡Actualización de Navidad! Kit Navidad con 5 mascotas nuevas (Reno, Papá Noel, Grinch, Muñeco de nieve y Elfo), capa, alas y bandana de Navidad y 3 bufandas. Se consigue entrando al launcher del 15 de noviembre al 3 de enero y es tuyo para siempre.\nDurante el evento el launcher y los menús del juego se visten de Navidad: portada nevada, nieve, renos y el trineo de Papá Noel (se puede quitar en Ajustes → Apariencia y en el juego con «Diseño de temporada»).\nCosméticos organizados por subcategorías (Normales, Exclusivas y eventos) en todas las pestañas, en el launcher y en el juego.\nLas animaciones del launcher se pausan con la ventana minimizada o en segundo plano para ahorrar recursos.",
+    "version": "1.1.15",
+    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.15/KaosMC-Launcher-Setup-1.1.15.exe",
+    "sha256": "623307908c0fd63fc94a7a363204b33733a1a0fed3709c09ecddebe9251923d4",
+    "notes": "¡Nuevo! El Chat Multistream ya es compatible con Kick: ve el chat de tu directo de Kick en el juego junto al de Twitch, YouTube y TikTok, con sus medallas (streamer, mod, VIP, OG, sub…) y el color de cada nombre.\nPara activarlo: en el juego abre el menú de KaosMC (Mayús derecho), entra en el módulo «Chat Multistream», actívalo y escribe tu canal en «Canal de Kick» (el nombre o el enlace kick.com/tucanal). No hace falta cuenta ni clave.\nPuedes mover, cambiar el tamaño y la opacidad de la ventana del chat desde el editor del HUD, como el resto de módulos.",
     "mandatory": false
   }
 }
