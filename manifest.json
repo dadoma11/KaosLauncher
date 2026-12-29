@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "published": "2026-11-28",
+  "published": "2026-12-29",
   "mcVersion": "26.1.2",
   "fabricLoader": "0.19.5",
   "links": {
@@ -27,14 +27,14 @@
   "pack": [
     {
       "projectId": "P7dR8mSH",
-      "versionId": "3dM0X6ou",
-      "version": "0.155.3+26.1.2",
+      "versionId": "eWibLX0f",
+      "version": "0.155.5+26.1.2",
       "slug": "fabric-api"
     },
     {
       "projectId": "AANobbMI",
-      "versionId": "uuAbsbbF",
-      "version": "mc26.1.2-0.9.4-beta.1-fabric",
+      "versionId": "PpYtWuMk",
+      "version": "mc26.1.2-0.9.4-fabric",
       "slug": "sodium"
     },
     {
@@ -51,14 +51,14 @@
     },
     {
       "projectId": "NNAgCjsB",
-      "versionId": "uX7jTLfw",
-      "version": "1.12.2",
+      "versionId": "kqX6zOWX",
+      "version": "1.12.3",
       "slug": "entityculling"
     },
     {
       "projectId": "5ZwdcRci",
-      "versionId": "xOA9hbpf",
-      "version": "1.15.3+26.1-fabric",
+      "versionId": "as4aVtoY",
+      "version": "1.15.5+26.1-fabric",
       "slug": "immediatelyfast"
     },
     {
@@ -75,8 +75,8 @@
     },
     {
       "projectId": "mOgUt4GM",
-      "versionId": "ZJ6YTrMY",
-      "version": "18.0.2",
+      "versionId": "CKhti9T9",
+      "version": "18.1.0-beta.2",
       "slug": "modmenu"
     },
     {
@@ -87,8 +87,8 @@
     },
     {
       "projectId": "pZ2wrerK",
-      "versionId": "7xQ43ksm",
-      "version": "3.3.0-b.build.177",
+      "versionId": "T9OIqPwN",
+      "version": "3.6.0-b.build.182+mc26.1-26.4",
       "slug": "emotecraft"
     },
     {
@@ -99,8 +99,8 @@
     },
     {
       "projectId": "9s6osm5g",
-      "versionId": "GFM8zh9J",
-      "version": "26.1.154+fabric",
+      "versionId": "otcy0WYn",
+      "version": "26.1.170+fabric",
       "slug": "cloth-config"
     },
     {
@@ -111,21 +111,107 @@
     },
     {
       "projectId": "ha1mEyJS",
-      "versionId": "edC6tpuF",
-      "version": "1.2.10",
+      "versionId": "akwsPdPB",
+      "version": "1.3.1+mc.26.x",
       "slug": "player-animation-library"
     }
   ],
   "client": {
-    "version": "1.1.15",
-    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.15/kaosmc-client-1.1.15.jar",
-    "sha256": "76ae7f5fca125416dc23a72fd0dfabdba5c4b79a2def641233d439b64eb7423a"
+    "version": "1.1.16",
+    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16.jar",
+    "sha256": "e08635131c50aa725669ae2d5cfe000f37553ad2fc9e12c17206a301fa5e1620"
   },
+  "clients": [
+    {
+      "mc": ">=1.20 <=1.20.1",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.20.1.jar",
+      "sha256": "f673fa2cb1c661b91b01bdae29d1a867a3a978ec248b049d8e4032f1cda4a81e"
+    },
+    {
+      "mc": ">=1.20.3 <=1.20.4",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.20.4.jar",
+      "sha256": "989e1bb7728cc7e0b62e502f864c4a979d613f261d94c1cd333ec018a69e06fa"
+    },
+    {
+      "mc": ">=1.20.5 <=1.20.6",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.20.6.jar",
+      "sha256": "f26637ab351aa5a3dd8f5decbf0c0311f940c874159a4c70a5cc7c5f97b78f0d"
+    },
+    {
+      "mc": ">=1.21 <=1.21.1",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.1.jar",
+      "sha256": "e203f716498bd8ee94b20ebd2c8537aa929d6ce9b2711a8b0d4c06dfe8e5a9ab"
+    },
+    {
+      "mc": ">=1.21.9 <=1.21.10",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.10.jar",
+      "sha256": "553f15777f42de5c5fcfa416a280df8410bcf3737feeba13601a61d96623a737"
+    },
+    {
+      "mc": "1.21.11",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.11.jar",
+      "sha256": "ae590d987d5e993aaa690a1f3e7204d1bdf6339660089b7a901e0a4a89db42d8"
+    },
+    {
+      "mc": ">=1.21.2 <=1.21.3",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.3.jar",
+      "sha256": "e54a31989f269465129c163ea14e3ac09c58765d70fe17e40bdfe7334f6830f7"
+    },
+    {
+      "mc": "1.21.4",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.4.jar",
+      "sha256": "7cf3329c99d983e15e9f927586e18b524f1c50c580c8b6522038dea799b5ee18"
+    },
+    {
+      "mc": "1.21.5",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.5.jar",
+      "sha256": "dfa61ab23d7f34b578f58a6cf8ff48d15de91de0c4fdde6fd3c2f207215f8427"
+    },
+    {
+      "mc": "1.21.6",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.6.jar",
+      "sha256": "2e4a397b7fcde3e5a1740c6a3952749b586173a45049af32002d9a8161903972"
+    },
+    {
+      "mc": ">=1.21.7 <=1.21.8",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.8.jar",
+      "sha256": "7a6b54359f1a38c77900c52de813cc8bae903982ca8a6f6d87b58ec3eddb6ec0"
+    },
+    {
+      "mc": "~26.1",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+26.1.2.jar",
+      "sha256": "e08635131c50aa725669ae2d5cfe000f37553ad2fc9e12c17206a301fa5e1620"
+    },
+    {
+      "mc": "~26.2",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+26.2.jar",
+      "sha256": "7a85828bea8e3343bcd48460d1e961686fd3c46c1a07b3a8d377d13fd8da6d4c"
+    },
+    {
+      "mc": "~26.3",
+      "version": "1.1.16",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+26.3.jar",
+      "sha256": "4d268b6b5a7a3b08877d9881e51d7760eb8522382dd9ab46a462f2da77e4a00c"
+    }
+  ],
   "launcher": {
-    "version": "1.1.15",
-    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.15/KaosMC-Launcher-Setup-1.1.15.exe",
-    "sha256": "623307908c0fd63fc94a7a363204b33733a1a0fed3709c09ecddebe9251923d4",
-    "notes": "¡Nuevo! El Chat Multistream ya es compatible con Kick: ve el chat de tu directo de Kick en el juego junto al de Twitch, YouTube y TikTok, con sus medallas (streamer, mod, VIP, OG, sub…) y el color de cada nombre.\nPara activarlo: en el juego abre el menú de KaosMC (Mayús derecho), entra en el módulo «Chat Multistream», actívalo y escribe tu canal en «Canal de Kick» (el nombre o el enlace kick.com/tucanal). No hace falta cuenta ni clave.\nPuedes mover, cambiar el tamaño y la opacidad de la ventana del chat desde el editor del HUD, como el resto de módulos.",
+    "version": "1.1.16",
+    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/KaosMC-Launcher-Setup-1.1.16.exe",
+    "sha256": "24cb653ec9213911a3dca787eb85045a5fb8821418244899731e8724352cabac",
+    "notes": "¡Nuevo inicio! El launcher y el menú principal del juego son ahora una cabaña con la chimenea encendida y tu personaje leyendo junto a su perro. Pulsa los objetos: el perro abre las mascotas, la mesa los amigos, la estantería los mods… y el cartel de madera, JUGAR. En el juego, además, el farol abre las opciones, la cama tus cuentas y la casa de fuera sirve para salir. Un Jugador, Multijugador y Opciones ya no cambian de pantalla: la cámara se acerca a un rincón de la cabaña y el menú baja a un lado en un marco de madera, sin taparla.\nDurante la Navidad (hasta el 3 de enero) la cabaña está decorada y nevada, también dentro del juego. Después vuelve sola a su aspecto normal.\n¡KaosMC Client ya funciona en todas las versiones! Desde la 1.20.1 hasta la 26.3 (salvo 1.20.2), con sus módulos, HUD, cosméticos y mascotas. Al elegir el modloader de una instalación puedes escoger Vanilla, Fabric, Fabric + mods o Kaos.\nClips y clip de muerte en vídeo: con FFmpeg instalado (Ajustes → Juego) eliges calidad (480p, 720p o 1080p) y hasta 2 minutos. Sin FFmpeg, el juego te dice qué falta. La duración que tuvieras elegida vuelve a la de fábrica.\nMenos consumo mientras juegas: la comprobación de programas del anti-cheat es mucho más ligera.\nEl launcher ya solo admite cuentas oficiales de Minecraft (Microsoft), para cumplir las normas de Mojang.\nAlgunas funciones dependen de la versión de Minecraft: color de hitbox y del contorno de bloque, 1.21.11+; alas partidas con élitros y tu personaje en el menú del juego, 1.21.9+; motion blur, 1.21.2+.",
     "mandatory": false
   }
 }
