@@ -117,101 +117,101 @@
     }
   ],
   "client": {
-    "version": "1.1.16",
-    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16.jar",
-    "sha256": "e08635131c50aa725669ae2d5cfe000f37553ad2fc9e12c17206a301fa5e1620"
+    "version": "1.1.17",
+    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17.jar",
+    "sha256": "7e91e0fd26f1e8a9114e7bb8b723ba5e0c94184d4333811ad37ce3cfc8bef45f"
   },
   "clients": [
     {
       "mc": ">=1.20 <=1.20.1",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.20.1.jar",
-      "sha256": "f673fa2cb1c661b91b01bdae29d1a867a3a978ec248b049d8e4032f1cda4a81e"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.20.1.jar",
+      "sha256": "248580661a4e758d9ff16c28da9a6ba727ca5eb392a345860570ff08ad97e9f6"
     },
     {
       "mc": ">=1.20.3 <=1.20.4",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.20.4.jar",
-      "sha256": "989e1bb7728cc7e0b62e502f864c4a979d613f261d94c1cd333ec018a69e06fa"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.20.4.jar",
+      "sha256": "4fc6bc130f974786579d6b948dd26456b9512eaba4455e1078dbf8db10945367"
     },
     {
       "mc": ">=1.20.5 <=1.20.6",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.20.6.jar",
-      "sha256": "f26637ab351aa5a3dd8f5decbf0c0311f940c874159a4c70a5cc7c5f97b78f0d"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.20.6.jar",
+      "sha256": "c4b7a00657efd4323902d3d7c564ee2c694754c04d1a741ba67e1b585a0305e9"
     },
     {
       "mc": ">=1.21 <=1.21.1",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.1.jar",
-      "sha256": "e203f716498bd8ee94b20ebd2c8537aa929d6ce9b2711a8b0d4c06dfe8e5a9ab"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.1.jar",
+      "sha256": "c9f1d1392ac77ff3b721d897cab2334ab5b6b7dd866c5985f442e94d577785ea"
     },
     {
       "mc": ">=1.21.9 <=1.21.10",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.10.jar",
-      "sha256": "553f15777f42de5c5fcfa416a280df8410bcf3737feeba13601a61d96623a737"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.10.jar",
+      "sha256": "9c456a53a592460bf07553e4eca74a3873a8337a63ab3b6941d2d404ceb452e1"
     },
     {
       "mc": "1.21.11",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.11.jar",
-      "sha256": "ae590d987d5e993aaa690a1f3e7204d1bdf6339660089b7a901e0a4a89db42d8"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.11.jar",
+      "sha256": "f95bbe453b1b727ceac570e9ab2064d55196a0d803dfa2e0f9e608c090dd5b25"
     },
     {
       "mc": ">=1.21.2 <=1.21.3",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.3.jar",
-      "sha256": "e54a31989f269465129c163ea14e3ac09c58765d70fe17e40bdfe7334f6830f7"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.3.jar",
+      "sha256": "a990a1ff59791c6332671b000b8247c9f306ae8772993d9255455fc1a82f2e84"
     },
     {
       "mc": "1.21.4",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.4.jar",
-      "sha256": "7cf3329c99d983e15e9f927586e18b524f1c50c580c8b6522038dea799b5ee18"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.4.jar",
+      "sha256": "94305a433fcdb4a7f26894ffb692a1f7b886b3073f3887d90e125a110a8bef34"
     },
     {
       "mc": "1.21.5",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.5.jar",
-      "sha256": "dfa61ab23d7f34b578f58a6cf8ff48d15de91de0c4fdde6fd3c2f207215f8427"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.5.jar",
+      "sha256": "b1b2488a61839e494a038af9962bdd35403a14bcdfb4a15c0029eaef59d25156"
     },
     {
       "mc": "1.21.6",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.6.jar",
-      "sha256": "2e4a397b7fcde3e5a1740c6a3952749b586173a45049af32002d9a8161903972"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.6.jar",
+      "sha256": "161ad165935c5eb7866c0db3416434b3d64b1d1dd382a029c9059023ce473ba2"
     },
     {
       "mc": ">=1.21.7 <=1.21.8",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+1.21.8.jar",
-      "sha256": "7a6b54359f1a38c77900c52de813cc8bae903982ca8a6f6d87b58ec3eddb6ec0"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+1.21.8.jar",
+      "sha256": "1756ea86ae1d49b4c820f36c054ab92750f7c075201800408c4f0bb6faad36da"
     },
     {
       "mc": "~26.1",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+26.1.2.jar",
-      "sha256": "e08635131c50aa725669ae2d5cfe000f37553ad2fc9e12c17206a301fa5e1620"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+26.1.2.jar",
+      "sha256": "7e91e0fd26f1e8a9114e7bb8b723ba5e0c94184d4333811ad37ce3cfc8bef45f"
     },
     {
       "mc": "~26.2",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+26.2.jar",
-      "sha256": "7a85828bea8e3343bcd48460d1e961686fd3c46c1a07b3a8d377d13fd8da6d4c"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+26.2.jar",
+      "sha256": "6292f85bdeae2e46768cab45b294ebf7d41ac6171702c0ef36eb0df54f9cae93"
     },
     {
       "mc": "~26.3",
-      "version": "1.1.16",
-      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/kaosmc-client-1.1.16+26.3.jar",
-      "sha256": "4d268b6b5a7a3b08877d9881e51d7760eb8522382dd9ab46a462f2da77e4a00c"
+      "version": "1.1.17",
+      "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/kaosmc-client-1.1.17+26.3.jar",
+      "sha256": "d7a965abfcf6fa9e097d85f6a2430ae1d9dc2be9c7a002f0fab0b7b3f91e098d"
     }
   ],
   "launcher": {
-    "version": "1.1.16",
-    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.16/KaosMC-Launcher-Setup-1.1.16.exe",
-    "sha256": "24cb653ec9213911a3dca787eb85045a5fb8821418244899731e8724352cabac",
-    "notes": "¡Nuevo inicio! El launcher y el menú principal del juego son ahora una cabaña con la chimenea encendida y tu personaje leyendo junto a su perro. Pulsa los objetos: el perro abre las mascotas, la mesa los amigos, la estantería los mods… y el cartel de madera, JUGAR. En el juego, además, el farol abre las opciones, la cama tus cuentas y la casa de fuera sirve para salir. Un Jugador, Multijugador y Opciones ya no cambian de pantalla: la cámara se acerca a un rincón de la cabaña y el menú baja a un lado en un marco de madera, sin taparla.\nDurante la Navidad (hasta el 3 de enero) la cabaña está decorada y nevada, también dentro del juego. Después vuelve sola a su aspecto normal.\n¡KaosMC Client ya funciona en todas las versiones! Desde la 1.20.1 hasta la 26.3 (salvo 1.20.2), con sus módulos, HUD, cosméticos y mascotas. Al elegir el modloader de una instalación puedes escoger Vanilla, Fabric, Fabric + mods o Kaos.\nClips y clip de muerte en vídeo: con FFmpeg instalado (Ajustes → Juego) eliges calidad (480p, 720p o 1080p) y hasta 2 minutos. Sin FFmpeg, el juego te dice qué falta. La duración que tuvieras elegida vuelve a la de fábrica.\nMenos consumo mientras juegas: la comprobación de programas del anti-cheat es mucho más ligera.\nEl launcher ya solo admite cuentas oficiales de Minecraft (Microsoft), para cumplir las normas de Mojang.\nAlgunas funciones dependen de la versión de Minecraft: color de hitbox y del contorno de bloque, 1.21.11+; alas partidas con élitros y tu personaje en el menú del juego, 1.21.9+; motion blur, 1.21.2+.",
+    "version": "1.1.17",
+    "url": "https://github.com/dadoma11/KaosLauncher/releases/download/v1.1.17/KaosMC-Launcher-Setup-1.1.17.exe",
+    "sha256": "d85603ed3303746691e922e5fcacd9383ab3066dbe4d7a0a48663054110f1800",
+    "notes": "¡Cargas mucho más rápidas! Entrar al servidor o cambiar de modalidad ya no deja la pantalla de carga parada tanto tiempo: en nuestras pruebas con la 26.1.2, pasar a Survival baja de unos 22 a unos 5 segundos. Funciona en Minecraft 26.1.2, 26.2 y 26.3.\n¡Nuevo inicio! El launcher y el menú principal del juego son ahora una cabaña con la chimenea encendida y tu personaje leyendo junto a su perro. Pulsa los objetos: el perro abre las mascotas, la mesa los amigos, la estantería los mods… y el cartel de madera, JUGAR. En el juego, además, el farol abre las opciones, la cama tus cuentas y la casa de fuera sirve para salir. Un Jugador, Multijugador y Opciones ya no cambian de pantalla: la cámara se acerca a un rincón de la cabaña y el menú baja a un lado en un marco de madera, sin taparla.\nDurante la Navidad (hasta el 3 de enero) la cabaña está decorada y nevada, también dentro del juego. Después vuelve sola a su aspecto normal.\n¡KaosMC Client ya funciona en todas las versiones! Desde la 1.20.1 hasta la 26.3 (salvo 1.20.2), con sus módulos, HUD, cosméticos y mascotas. Al elegir el modloader de una instalación puedes escoger Vanilla, Fabric, Fabric + mods o Kaos.\nClips y clip de muerte en vídeo: con FFmpeg instalado (Ajustes → Juego) eliges calidad (480p, 720p o 1080p) y hasta 2 minutos. Sin FFmpeg, el juego te dice qué falta. La duración que tuvieras elegida vuelve a la de fábrica.\nMenos consumo mientras juegas: la comprobación de programas del anti-cheat es mucho más ligera.\nEl launcher ya solo admite cuentas oficiales de Minecraft (Microsoft), para cumplir las normas de Mojang.\nAlgunas funciones dependen de la versión de Minecraft: color de hitbox y del contorno de bloque, 1.21.11+; alas partidas con élitros y tu personaje en el menú del juego, 1.21.9+; motion blur, 1.21.2+.",
     "mandatory": false
   }
 }
